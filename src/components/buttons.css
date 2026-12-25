@@ -1,0 +1,64 @@
+.btn {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  padding: 15px 30px;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: all 0.15s;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn--primary {
+  background: var(--cobalt);
+  color: var(--ink);
+  font-weight: 600;
+  border: 3px solid var(--cobalt);
+}
+
+.btn--primary:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+  transform: translate(-2px, -2px);
+}
+
+.btn--ghost {
+  color: var(--ink);
+  background: transparent;
+  border: 3px solid var(--amber);
+}
+
+.btn--ghost:hover {
+  background: var(--amber);
+  color: var(--bg);
+  transform: translate(-2px, -2px);
+}
+
+/* Smaller variant used on project cards */
+.btn--sm {
+  padding: 9px 18px;
+  font-size: 12px;
+  border-width: 2px;
+}
+
+.btn--sm.btn--ghost:hover {
+  transform: translate(-1px, -1px);
+}
+
+/* Disabled state: no link is present.
+   Same footprint as an active button so layout never shifts once a link
+   is added later, but visually inert and not interactive. */
+.btn--disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  pointer-events: none;
+  border-color: var(--border-soft) !important;
+  color: var(--ink-dim) !important;
+  background: transparent !important;
+}
+
+.btn--disabled:hover {
+  transform: none !important;
+}

@@ -1,0 +1,53 @@
+@import "./section.css";
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.skill-cat {
+  background: var(--panel);
+  border: 2px solid var(--border-soft);
+  padding: 24px;
+}
+
+.skill-cat h4 {
+  font-size: 12px;
+  color: var(--red);
+  letter-spacing: 0.05em;
+  margin-bottom: 16px;
+}
+
+.skill-cat:nth-child(3n + 1) h4 {
+  color: var(--red);
+}
+.skill-cat:nth-child(3n + 2) h4 {
+  color: var(--amber);
+}
+.skill-cat:nth-child(3n + 3) h4 {
+  color: var(--cobalt);
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tag {
+  font-size: 13px;
+  color: var(--ink-dim);
+}
+
+.skill-tag:not(:last-child)::after {
+  content: "·";
+  margin-left: 8px;
+  color: var(--border-soft);
+}
+
+@media (max-width: 800px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
